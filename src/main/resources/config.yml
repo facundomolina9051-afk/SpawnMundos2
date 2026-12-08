@@ -1,0 +1,9 @@
+grupos:
+  survival_grupo:
+    mundo-destino: survival
+    mundos:
+      - survival
+      - survival_nether
+      - survival_end
+
+spawns: {}
