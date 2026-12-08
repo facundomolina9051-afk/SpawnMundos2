@@ -1,0 +1,24 @@
+name: SpawnMundos
+version: '1.1'
+main: com.ejemplo.spawnmundos.SpawnMundos
+api-version: '26.3'
+commands:
+  spawn:
+    description: Te lleva al spawn de tu mundo o grupo de mundos
+    usage: /spawn
+  setspawn:
+    description: Guarda el spawn del mundo actual o grupo
+    usage: /setspawn
+    permission: spawnmundos.admin
+  juntarmundos:
+    description: Une varios mundos para que compartan el mismo spawn
+    usage: /juntarmundos <grupo> <mundo1> <mundo2> [mundo3...]
+    permission: spawnmundos.admin
+  spawnmundo:
+    description: Elige el mundo especial al que manda /spawn en un grupo
+    usage: /spawnmundo <grupo> <mundoDestino>
+    permission: spawnmundos.admin
+permissions:
+  spawnmundos.admin:
+    description: Permite configurar spawns y agrupar mundos
+    default: op
